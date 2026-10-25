@@ -1,3 +1,13 @@
+## Français
+
+Outil pour rechercher des composants électroniques chez JLCPCB selon des contraintes comme la valeur, la tolérance ou le type. Exemple : comparer des condensateurs compatibles avec un circuit.
+
+## English
+
+A tool for finding electronic components at JLCPCB using constraints such as value, tolerance, or type. Example: compare capacitors that fit a board design.
+
+---
+
 # jlcsearch (in-stock jlcpcb search engine and API)
 
 [Search for Parts](https://jlcsearch.tscircuit.com) ⋅ [tscircuit](https://github.com/tscircuit/tscircuit) ⋅ [discord](https://tscircuit.com/join)
